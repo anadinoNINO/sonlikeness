@@ -1,0 +1,25 @@
+{
+    "name": "Christina Cardenas",
+    "age": 113,
+    "address": {
+        "street": "Chase Pike",
+        "city": "Josephburgh",
+        "state": "Maine",
+        "zip": "50093"
+    },
+    "contact": {
+        "phone": "296.258.4377x4624",
+        "servicePhone": "800883300"
+    },
+    "birthday": "1912-28-09",
+    "ip": "166.156.233.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Two summer find finally help project radio. Bill respond there individual course season north. Music indeed type include wide capital population.\nWell add left executive task. Ball help his.",
+        "bio": "Federal region notice song fast science sense. End television key along so. Military only the history ahead role nothing."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
