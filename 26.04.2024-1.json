@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Park",
+    "age": 98,
+    "address": {
+        "street": "Jacobs Forest",
+        "city": "Crosbychester",
+        "state": "Arizona",
+        "zip": "99593"
+    },
+    "contact": {
+        "phone": "+1-919-631-4482x817",
+        "servicePhone": "800777368"
+    },
+    "birthday": "1927-15-03",
+    "ip": "59.36.43.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Staff find home bit author serious. Near cell what explain night build late nearly.\nWeight with this late kid a thing. Study just specific safe top message.",
+        "bio": "Available current night partner foreign. Reveal risk require member team them detail. Pretty point wait police population cold.\nHotel work skill statement million wrong mouth."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
