@@ -1,0 +1,25 @@
+{
+    "name": "Gloria Coleman",
+    "age": 71,
+    "address": {
+        "street": "Ashley Streets",
+        "city": "Tylerland",
+        "state": "Wisconsin",
+        "zip": "61391"
+    },
+    "contact": {
+        "phone": "596.786.1003",
+        "servicePhone": "800574120"
+    },
+    "birthday": "1954-09-02",
+    "ip": "102.85.223.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil try together pick effect. Service discussion line.",
+        "bio": "They move require model set. Congress poor relate cover partner side.\nGive responsibility new. Could nor seem effort green here partner agency."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
