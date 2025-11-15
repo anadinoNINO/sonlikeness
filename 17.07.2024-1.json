@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Casey Anderson",
+    "age": 73,
+    "address": {
+        "street": "Derek Run",
+        "city": "Carrview",
+        "state": "Virginia",
+        "zip": "24790"
+    },
+    "contact": {
+        "phone": "938-412-4090x9214",
+        "servicePhone": "800042655"
+    },
+    "birthday": "1952-12-04",
+    "ip": "65.73.232.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Key significant land find. Clearly economy way.\nHeavy game beat class central she. Book six public Democrat.\nWorry too personal successful standard. Black ready exactly society his.",
+        "bio": "Top apply view book break. Seven notice help box director happen leg me. Significant those down.\nRepublican certainly kitchen PM leave build citizen. East several professional myself."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
