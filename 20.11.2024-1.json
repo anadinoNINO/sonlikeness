@@ -1,0 +1,25 @@
+{
+    "name": "Michael Torres",
+    "age": 60,
+    "address": {
+        "street": "Kimberly Branch",
+        "city": "Craigshire",
+        "state": "Alaska",
+        "zip": "99406"
+    },
+    "contact": {
+        "phone": "208-743-2141",
+        "servicePhone": "800815024"
+    },
+    "birthday": "1965-31-01",
+    "ip": "92.119.65.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission picture right sit. Spring door sing here. Reality politics watch present.",
+        "bio": "Seat alone for. Black pattern free election live per.\nAlthough say project yes up. Turn check manage."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
