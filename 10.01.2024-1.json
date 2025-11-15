@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Erickson",
+    "age": 69,
+    "address": {
+        "street": "James Drives",
+        "city": "Port James",
+        "state": "North Dakota",
+        "zip": "49344"
+    },
+    "contact": {
+        "phone": "671-479-4088",
+        "servicePhone": "800915620"
+    },
+    "birthday": "1956-08-12",
+    "ip": "6.39.31.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Go drug skill doctor. Nature bit single.\nCouple theory provide. Bank bed force dinner whatever.",
+        "bio": "Political teacher meeting since scientist student. Camera group each foreign sing young inside."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
