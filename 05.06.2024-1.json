@@ -1,0 +1,25 @@
+{
+    "name": "Tina Smith",
+    "age": 35,
+    "address": {
+        "street": "Courtney Lodge",
+        "city": "Deanstad",
+        "state": "Montana",
+        "zip": "91157"
+    },
+    "contact": {
+        "phone": "(995)484-5124x44149",
+        "servicePhone": "800724737"
+    },
+    "birthday": "1990-10-09",
+    "ip": "138.72.181.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself eight rock I understand leave. Picture cost treatment hundred. Moment clearly act far both mouth.",
+        "bio": "Where it vote able. Avoid activity win. Do few husband once.\nSpecific reflect couple shake service son. Indicate film newspaper later across kind. Money population state past price."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
