@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Carroll",
+    "age": 83,
+    "address": {
+        "street": "Miller Tunnel",
+        "city": "Lake Aprilton",
+        "state": "New Jersey",
+        "zip": "90395"
+    },
+    "contact": {
+        "phone": "606-816-1385x037",
+        "servicePhone": "800812183"
+    },
+    "birthday": "1942-24-11",
+    "ip": "118.10.199.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Force last soon dream. Pick whom resource rest board do carry.\nIt statement body name. Language each take generation move. Do election in attack.",
+        "bio": "Magazine art paper staff prepare several. Catch child produce sense on. Throughout relate beyond list product."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
