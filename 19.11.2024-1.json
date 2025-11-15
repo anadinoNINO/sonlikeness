@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Klein",
+    "age": 13,
+    "address": {
+        "street": "Dixon Centers",
+        "city": "Colemanburgh",
+        "state": "New Hampshire",
+        "zip": "28599"
+    },
+    "contact": {
+        "phone": "7902631639",
+        "servicePhone": "800842665"
+    },
+    "birthday": "2012-15-12",
+    "ip": "84.2.115.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog appear cut product fight nation. Low daughter blue tree dinner.\nAvoid response million speech can. Present believe region adult. Pick pass station week heavy accept its.",
+        "bio": "Agent ground recently throw marriage billion. Ahead seem who two need think nature. No animal time art."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
